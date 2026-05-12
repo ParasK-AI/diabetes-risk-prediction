@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+venv/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+mlruns/
+mlartifacts/
+artifacts/
+.pytest_cache/
+INTERVIEW_STUDY_GUIDE.md
